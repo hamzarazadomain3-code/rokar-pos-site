@@ -1,5 +1,5 @@
 {
-  "generatedFrom": "Rokar POS v2.10.0",
+  "generatedFrom": "Rokar POS v2.23.0",
   "shop": "Al-Madina General Store",
   "sampleData": true,
   "viewport": {
@@ -10,42 +10,42 @@
     {
       "screen": "dashboard",
       "file": "dashboard.webp",
-      "kb": 81,
+      "kb": 101,
       "width": 1949,
       "height": 1020
     },
     {
       "screen": "billing",
       "file": "billing.webp",
-      "kb": 71,
+      "kb": 82,
       "width": 1949,
       "height": 1020
     },
     {
       "screen": "inventory",
       "file": "inventory.webp",
-      "kb": 73,
+      "kb": 79,
       "width": 1949,
       "height": 1020
     },
     {
       "screen": "udhaar",
       "file": "udhaar.webp",
-      "kb": 64,
+      "kb": 99,
       "width": 1949,
       "height": 1020
     },
     {
       "screen": "purchases",
       "file": "purchases.webp",
-      "kb": 47,
+      "kb": 75,
       "width": 1949,
       "height": 1020
     },
     {
       "screen": "reports",
       "file": "reports.webp",
-      "kb": 55,
+      "kb": 65,
       "width": 1949,
       "height": 1020
     }
