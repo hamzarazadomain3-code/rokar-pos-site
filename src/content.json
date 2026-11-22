@@ -9,7 +9,7 @@
     "downloadUrl": "https://github.com/hamzarazadomain3-code/pos-releases/releases/latest/download/RokarPOS-Setup.exe",
     "releasesPage": "https://github.com/hamzarazadomain3-code/pos-releases/releases/latest",
     "webAppUrl": "https://rokar-pos.bakery-saas.workers.dev/",
-    "latestVersion": "2.23.0",
+    "latestVersion": "2.30.0",
     "contact": {
       "phone": "",
       "phoneTel": "",
@@ -167,9 +167,18 @@
         "Low-stock threshold set karein — app alert de, dashboard par list banaye aur email bhi bheje"
       ],
       "preview": [
-        { "k": "Udhaar Limit", "v": "Har customer ka apna" },
-        { "k": "Stock Alert", "v": "Threshold par khud alert" },
-        { "k": "Barcode", "v": "Billing screen par scan" }
+        {
+          "k": "Udhaar Limit",
+          "v": "Har customer ka apna"
+        },
+        {
+          "k": "Stock Alert",
+          "v": "Threshold par khud alert"
+        },
+        {
+          "k": "Barcode",
+          "v": "Billing screen par scan"
+        }
       ]
     },
     {
@@ -185,9 +194,18 @@
         "Supplier par bhi credit limit set kar sakte hain"
       ],
       "preview": [
-        { "k": "Expiry Alert", "v": "Default 30 din pehle" },
-        { "k": "Batch Stock", "v": "Jaldi expiring pehle" },
-        { "k": "Supplier Ledger", "v": "Kharid + payment + balance" }
+        {
+          "k": "Expiry Alert",
+          "v": "Default 30 din pehle"
+        },
+        {
+          "k": "Batch Stock",
+          "v": "Jaldi expiring pehle"
+        },
+        {
+          "k": "Supplier Ledger",
+          "v": "Kharid + payment + balance"
+        }
       ]
     },
     {
@@ -203,9 +221,18 @@
         "Har cashier ka shift alag: opening cash, closing cash aur farq (variance) bhi"
       ],
       "preview": [
-        { "k": "Weight Entry", "v": "50 gram step" },
-        { "k": "Units", "v": "500g / 1kg / box" },
-        { "k": "Shift Closing", "v": "Variance bhi" }
+        {
+          "k": "Weight Entry",
+          "v": "50 gram step"
+        },
+        {
+          "k": "Units",
+          "v": "500g / 1kg / box"
+        },
+        {
+          "k": "Shift Closing",
+          "v": "Variance bhi"
+        }
       ]
     },
     {
@@ -222,9 +249,18 @@
         "Return par maal wapas stock me chala jata hai, refund cash ya udhaar credit dono ho sakta hai"
       ],
       "preview": [
-        { "k": "Variants", "v": "Size x colour, khud ban jate hain" },
-        { "k": "Sticker", "v": "Apna pitch (mm)" },
-        { "k": "Promotion", "v": "% kam, fixed, ya 2 kharido 1 free" }
+        {
+          "k": "Variants",
+          "v": "Size x colour, khud ban jate hain"
+        },
+        {
+          "k": "Sticker",
+          "v": "Apna pitch (mm)"
+        },
+        {
+          "k": "Promotion",
+          "v": "% kam, fixed, ya 2 kharido 1 free"
+        }
       ]
     },
     {
@@ -240,9 +276,18 @@
         "Purchase order, supplier payment aur supplier ledger bhi isi app me"
       ],
       "preview": [
-        { "k": "Rate", "v": "Retail ya wholesale" },
-        { "k": "Quotation", "v": "Quote se seedha bill" },
-        { "k": "Ledger", "v": "Excel export" }
+        {
+          "k": "Rate",
+          "v": "Retail ya wholesale"
+        },
+        {
+          "k": "Quotation",
+          "v": "Quote se seedha bill"
+        },
+        {
+          "k": "Ledger",
+          "v": "Excel export"
+        }
       ]
     }
   ],
@@ -475,6 +520,69 @@
   ],
   "testimonials": [],
   "changelog": [
+    {
+      "version": "2.30.0",
+      "date": "2026-11-22",
+      "title": "Purani bill ke item / qty / price ab badal sakte hain, Amend naye jagah se, aur app log khud rotate hota hai",
+      "notes": [
+        "Ab koi bhi purani (poori ho chuki) bill ka item, quantity ya price change kar sakte hain — Billing mein Amend modal ka naya Items tab.",
+        "Qty kam karne par maal wapas shelf par jaata hai, aur wahi batch wapas bhar jaata hai. Qty barhane par maal sabse purane batch (FIFO) se nikalta hai.",
+        "Price sirf change karne par stock bilkul nahi chalta — sirf hisaab badalta hai.",
+        "Customer ke bill mein farq udhaar (khata) mein adjust hota hai, aur namok bill mein cash drawer mein. Total hamesha sahi rehta hai.",
+        "Amend ab Customer profile (khata) aur Reports ke \"Bills in this period\" panel se bhi khul jata hai — sirf owner aur manager ke liye.",
+        "Product search ab SKU ya barcode code se bhi chalta hai: code type karein aur Enter dabayein, seedha sahi product mil jayega.",
+        "App ki log file ab apne aap rotate hoti hai (5 MB ke baad nayi file, 3 purani files rakhi jaati hain, 30 din baad purani delete) — disk bhar nahi hota.",
+        "Refund ya return ho chuki bill par item amend nahi hota — wahan sirf wahi changes jo pehle se the wohi rahte hain."
+      ]
+    },
+    {
+      "version": "2.27.0",
+      "date": "2026-11-13",
+      "title": "Sale ke baad bill seedha WhatsApp par bhejein — Email aur SMS jaisa",
+      "notes": [
+        "Bill save hone ke baad \"Sale Completed\" mein ab WhatsApp ka option hai, bilkul Email aur SMS jaisa hi.",
+        "WhatsApp wala number khud customer ke number se bhar jata hai — cashier ko sirf button dabana hai.",
+        "Agar dusre number par bhejna ho to box mein number badal dein.",
+        "WhatsApp button hara hai taake foran dikh jaye.",
+        "Pehle ka chhota \"WhatsApp Receipt\" button hata diya — ab ek hi WhatsApp option hai, wahi Email/SMS ke saath."
+      ]
+    },
+    {
+      "version": "2.26.0",
+      "date": "2026-11-13",
+      "title": "WhatsApp reconnect fix — WhatsApp Web reload par link khud ba reconnect ho jata hai",
+      "notes": [
+        "WhatsApp Web apni page reload karta hai, jis se WhatsApp ka link toot jata tha aur receipt bhejte waqt \"getChat\" error aa jata tha.",
+        "Ab app khud detect kar ke dobara link kar leti hai — aapko QR dobara scan karne ki zaroorat NAHI.",
+        "Agar WhatsApp Web reload ho jaye to app background mein khud reconnect ho jati hai, aapko kuch karne ki zaroorat nahi.",
+        "Error message ab plain English mein aata hai, raw technical error nahi.",
+        "WhatsApp QR code ab bhi scan hone tak screen par tikka rehta hai.",
+        "Version bump 2.25.0 -> 2.26.0."
+      ]
+    },
+    {
+      "version": "2.25.0",
+      "date": "2026-11-12",
+      "title": "WhatsApp QR code fix — QR now stays visible until scanned, version bump to 2.25.0",
+      "notes": [
+        "WhatsApp QR code ab properly visible rehta hai jab tak scan na ho jaye (pehle 1-3 second mein gayab ho jata tha).",
+        "QR code ab tab tak dikhta rahega jab tak: WhatsApp connect na ho jaye, ya user Rescan QR na dabaye.",
+        "Polling interval 10 second kiya gaya taake unnecessary refresh na ho.",
+        "Version bump 2.24.0 -> 2.25.0 taake clients auto-update paayein."
+      ]
+    },
+    {
+      "version": "2.24.0",
+      "date": "2026-11-12",
+      "title": "Official Rokar POS branding (logo, icon, favicon), default wallpaper on every screen, aur auto-update fix",
+      "notes": [
+        "Rokar POS ka official logo (light/dark lockups), app icon (multi-res ICO), favicon set — artwork se generated, koi redraw/recolour nahi.",
+        "Default wallpaper: supplied isometric artwork (1920x1080 WebP) har screen par — login, lock, app shell. Admin \"Remove\" ab \"Reset to default\" karta hai (blank kabhi nahi).",
+        "Sidebar emerald gradient + white mark, login/lock/splash pe logo, index.html theme-color #0B5D4B.",
+        "Auto-update fix: GitHub API rate limit se bachne ke liye generic provider + CDN redirect (releases/latest/download/), retry/backoff, periodic re-check (6h), app-focus check.",
+        "Migration 079: primary_color emerald (#0B5D4B) seed jab purana default #2563eb ho."
+      ]
+    },
     {
       "version": "2.23.0",
       "date": "2026-11-12",
