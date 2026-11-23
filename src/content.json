@@ -9,7 +9,7 @@
     "downloadUrl": "https://github.com/hamzarazadomain3-code/pos-releases/releases/latest/download/RokarPOS-Setup.exe",
     "releasesPage": "https://github.com/hamzarazadomain3-code/pos-releases/releases/latest",
     "webAppUrl": "https://rokar-pos.bakery-saas.workers.dev/",
-    "latestVersion": "2.30.0",
+    "latestVersion": "2.31.0",
     "contact": {
       "phone": "",
       "phoneTel": "",
@@ -520,6 +520,22 @@
   ],
   "testimonials": [],
   "changelog": [
+    {
+      "version": "2.31.0",
+      "date": "2026-11-23",
+      "title": "Naya Purchase Order screen — live stock, units, draft, margin aur cost warning, aur Inventory se seedha live link",
+      "notes": [
+        "Purchase Order ka poora screen naya hai: supplier, expected date, ref no, notes aur discount/freight/tax — sab upar, aur neeche hamesha Total, Save draft, Create aur Cancel (footer kabhi cut nahi hota).",
+        "Har line par LIVE inventory: stock, minimum level (laal jab kam ho), aakhri khareed ka cost, product ka cost price, sale price aur unit ka conversion — jaise \"2 Carton = 24 pcs\".",
+        "Cost 10% se zyada badle to warning chip aata hai (purana cost → naya cost, % ke saath), aur margin bhi har line par dikhta hai.",
+        "Order ab Draft bhi ho sakta hai (Ctrl+S) — draft par koi paisa nahi lagta. Ctrl+Enter se seedha order, Delete se line hat jati hai (Undo bhi hai).",
+        "Low-stock items ya supplier ke products ek list mein aa jaate hain — kuch bhi add hone se pehle aap confirm karte hain.",
+        "Maal aane par stock BASE quantity se barhta hai (2 carton = 24 pieces), batch ka per-piece cost save hota hai, aur Inventory ka cost price last purchase ke mutabiq update hota hai (Settings se off bhi kar sakte hain).",
+        "Cash abhi dena ho to woh khulay shift se jud jata hai — shift band ho to app cash lene se mana kar deti hai, paise kho na jaayein.",
+        "Order cancel karne par wajah poochhi jati hai aur stock bilkul nahi chalta.",
+        "Purchase Order ki print: A4 aur 80mm thermal — dono ek hi print system se, shop ke naam ke saath."
+      ]
+    },
     {
       "version": "2.30.0",
       "date": "2026-11-22",

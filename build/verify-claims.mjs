@@ -284,7 +284,10 @@ for (let i = 1; i < versions.length; i++) {
 for (let i = 1; i < content.changelog.length; i++) {
   const prev = content.changelog[i - 1].date;
   const cur = content.changelog[i].date;
-  if (cur >= prev)
+  // Two releases can ship on the SAME day (2.26.0 and 2.27.0 both went out on
+  // 2026-11-13), so only a date that is LATER than the previous one breaks the
+  // order. `>=` used to reject those same-day pairs as false positives.
+  if (cur > prev)
     problems.push(`changelog dates must ascend: ${versions[i]} (${cur}) is dated after ${versions[i - 1]} (${prev})`);
 }
 
