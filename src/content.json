@@ -9,7 +9,7 @@
     "downloadUrl": "https://github.com/hamzarazadomain3-code/pos-releases/releases/latest/download/RokarPOS-Setup.exe",
     "releasesPage": "https://github.com/hamzarazadomain3-code/pos-releases/releases/latest",
     "webAppUrl": "https://rokar-pos.bakery-saas.workers.dev/",
-    "latestVersion": "2.31.0",
+    "latestVersion": "2.32.0",
     "contact": {
       "phone": "",
       "phoneTel": "",
@@ -520,6 +520,20 @@
   ],
   "testimonials": [],
   "changelog": [
+    {
+      "version": "2.32.0",
+      "date": "2026-11-23",
+      "title": "Date field par click karein to ab asli calendar khulta hai — poori app mein",
+      "notes": [
+        "Har date field par click karne se ek asli calendar khul jata hai: Purchase Order ki expected delivery date, Inventory ki expiry, Udhaar ki tareekh, Reports ke filters, Expenses, Promotions — poori app mein ek hi calendar.",
+        "Calendar app ke apne rangon mein hai (dark mode bhi), aur chhoti window mein bhi kabhi cut nahi hota — neeche jagah na ho to field ke upar khul jata hai.",
+        "Mahine aage/peeche (‹ ›), \"Today\" se aaj ki tareekh, aur \"Clear\" se field khali. Aaj ka din nishan-zada hota hai, chuna hua din alag rang mein.",
+        "Keyboard se bhi: date field par ArrowDown dabayein to calendar khulta hai, arrows se din badalta hai, Enter se select hota hai, PageUp/PageDown se mahina. Esc se sirf calendar band hota hai — form khula rehta hai.",
+        "Likhi hui tareekh pehle ki tarah kaam karti hai: 23/11/2026 likh kar Enter dabayein, wahi save hoti hai.",
+        "Jo tareekh click se chunte hain wahi save hoti hai (jaise Purchase Order ki delivery date) — hisaab aur database dono wahi rakhte hain.",
+        "Month aur din ke naam app ki zaban mein aate hain — English aur Urdu dono."
+      ]
+    },
     {
       "version": "2.31.0",
       "date": "2026-11-23",
