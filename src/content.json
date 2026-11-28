@@ -9,7 +9,7 @@
     "downloadUrl": "https://github.com/hamzarazadomain3-code/pos-releases/releases/latest/download/RokarPOS-Setup.exe",
     "releasesPage": "https://github.com/hamzarazadomain3-code/pos-releases/releases/latest",
     "webAppUrl": "https://rokar-pos.bakery-saas.workers.dev/",
-    "latestVersion": "2.32.0",
+    "latestVersion": "2.33.0",
     "contact": {
       "phone": "",
       "phoneTel": "",
@@ -520,6 +520,26 @@
   ],
   "testimonials": [],
   "changelog": [
+    {
+      "version": "2.33.0",
+      "date": "2026-11-28",
+      "title": "Stock, receipt aur printing sab theek - ek bade stabilization release",
+      "notes": [
+        "Stock ki hifazat: jis adjustment se stock kam nahi ho sakta, wo ab batch ka stock, mojod aur ledger teeno ko bilkul nahi chhedta - pehle batch ka stock ghayab ho jata tha.",
+        "Ek hi product ki do lines par bill karne par har line apna ALAG batch leti hai - FIFO report abhi sahi batch dikhata hai.",
+        "Expiry ek hi rule: kal expire hua batch kabhi nahi bikta, aaj expire hone wala abhi bik sakta hai, aur manager PIN + wajah ke saath sale kar sakta hai.",
+        "Return par batch wapas chhoda jata hai, shelf aur FIFO report ek doosre se match karte hain, aur cash refund drawer mein sirf EK baar jaata hai.",
+        "Dashboard, Reports aur Cash Drawer ka 'aaj' ab shop ke apne business day par hai - raat 12:30 ki sale 'kal' par nahi girti.",
+        "Purchase Order screen: Backspace quantity box par rows delete nahi karta, supplier badalne par app poochta hai aur original supplier naam rakhta hai, aur received order cancel nahi hota.",
+        "Printing: receipt preview se print karne par bhi cash drawer khulta hai aur 'Reprint last receipt' WAHI receipt print karta hai.",
+        "A5 purchase order ab invoice printer se aata hai (till ke thermal se nahi), label stock wahi page print hota hai jo shop ne set kiya, aur 'Print Test Page' button ab crash nahi karta.",
+        "Receipt preview, invoice, labels, purchase order aur udhaar statement - har preview ka toolbar ab Urdu me bhi hai.",
+        "Settings ka Printers panel aur receipt-template panel ab poori tarah English + Urdu me hain, aur width 'undefined' ki jagah asli mm dikhata hai.",
+        "Email/SMS/WhatsApp ke passwords ab computer ke secure store me encrypt hote hain, aur naye/updated password par ek hi shared policy lagti hai (PIN par nahi).",
+        "Password ke rules create aur update dono par lagte hain, 24 ghante se zyada khuli shift band ho jaati hai, aur 'naya owner password' wala screen ab app ke upar late nahi aata.",
+        "Poora release 103 test suites se guzra - har suite ka apna proof file hai."
+      ]
+    },
     {
       "version": "2.32.0",
       "date": "2026-11-23",
