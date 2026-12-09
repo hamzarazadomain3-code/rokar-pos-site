@@ -21,6 +21,9 @@ export default function DownloadSection() {
                   <Icon name="download" size={22} />
                   {DOWNLOAD.buttonLabel}
                 </a>
+                <a className="btn btn-ghost-dark" href="/client-guide/">
+                  Client Guide (PDF)
+                </a>
                 <span className="dl-facts">{DOWNLOAD.facts}</span>
               </div>
 

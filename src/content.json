@@ -43,6 +43,10 @@
       {
         "href": "#download",
         "label": "Download"
+      },
+      {
+        "href": "/client-guide/",
+        "label": "Client Guide"
       }
     ]
   },

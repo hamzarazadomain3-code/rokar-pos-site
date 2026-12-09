@@ -18,14 +18,26 @@ import { useCanRender3D } from './hooks/useCanRender3D';
 const Hero3D = lazy(() => import('./components/Hero3D'));
 const Admin = lazy(() => import('./admin/Admin'));
 const AdminGate = lazy(() => import('./admin/AdminGate'));
+// The client guide page. Lazy, like the 3D hero, so it never sits in the
+// first-load bundle of the home page (npm run verify:bundle checks that).
+const ClientGuide = lazy(() => import('./pages/ClientGuide'));
 
 export default function App() {
   const canRender3D = useCanRender3D();
   const hash = typeof window !== 'undefined' ? window.location.hash : '';
+  // The client guide has its own address (/client-guide/) so the desktop app
+  // and the QR code can point straight at it. Vercel rewrites that path to
+  // this shell (see vercel.json).
+  const path = typeof window !== 'undefined' ? window.location.pathname : '';
+  const isGuide = path.startsWith('/client-guide');
 
   return (
     <>
-      {hash.startsWith('#/admin') ? (
+      {isGuide ? (
+        <Suspense fallback={<div className="container guide-loading">Loading the client guide…</div>}>
+          <ClientGuide />
+        </Suspense>
+      ) : hash.startsWith('#/admin') ? (
         <Suspense fallback={<AdminGate />}>
           <Admin />
         </Suspense>

@@ -51,6 +51,7 @@ export default function Footer() {
             </a>
           ))}
           <a href={DOWNLOAD_URL}>Download Installer</a>
+          <a href="/client-guide/">Client Guide (PDF)</a>
           {RELEASES_PAGE && (
             <a href={RELEASES_PAGE} target="_blank" rel="noreferrer">
               All releases &amp; portable version
