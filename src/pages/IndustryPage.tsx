@@ -3,6 +3,7 @@ import { CONTENT } from '../content';
 import BreadcrumbList from '../components/BreadcrumbList';
 import Icon from '../components/Icon';
 import Reveal from '../components/Reveal';
+import { usePageMeta } from '../hooks/usePageMeta';
 import './pages.css';
 
 const SITE = 'https://rokarpos.co.uk';
@@ -18,11 +19,19 @@ export default function IndustryPage({ id }: IndustryPageProps) {
     window.scrollTo(0, 0);
   }, [id]);
 
+  usePageMeta(
+    industry
+      ? {
+          title: `${industry.name} POS — Rokar POS`,
+          description: industry.desc,
+          canonical: `${SITE}/industry/${industry.id}`,
+        }
+      : { title: 'Industry not found — Rokar POS', noindex: true },
+  );
+
   if (!industry) {
     return (
       <section className="industry-page">
-        <title>Industry not found — Rokar POS</title>
-        <meta name="robots" content="noindex" />
         <div className="container">
           <BreadcrumbList items={[{ label: 'Home', href: '/' }, { label: 'Industries', href: '/#industries' }]} />
           <h1>Industry not found</h1>
@@ -52,14 +61,6 @@ export default function IndustryPage({ id }: IndustryPageProps) {
 
   return (
     <section className="industry-page" aria-labelledby="industry-heading">
-      <title>{`${industry.name} POS — Rokar POS`}</title>
-      <meta name="description" content={industry.desc} />
-      <link rel="canonical" href={pageUrl} />
-      <meta property="og:type" content="website" />
-      <meta property="og:title" content={`${industry.name} POS — Rokar POS`} />
-      <meta property="og:description" content={industry.desc} />
-      <meta property="og:url" content={pageUrl} />
-
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbData) }}

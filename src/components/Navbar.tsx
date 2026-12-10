@@ -31,11 +31,23 @@ export default function Navbar() {
   );
 
   return (
-    <motion.header className="nav" style={{ background: bg, borderBottomColor: border }}>
+    <motion.header
+      className="nav"
+      style={
+        // On a page with a light background (blog, industry) the translucent
+        // bar from the home hero would blend into the cream and leave the white
+        // links at ~1.8:1. Keep it opaque there.
+        onHome
+          ? { background: bg, borderBottomColor: border }
+          : {
+              background: 'rgba(4, 28, 21, 0.94)',
+              borderBottomColor: 'rgba(16, 185, 129, 0.22)',
+            }
+      }
+    >
       <div className="container nav-inner">
         <a href={onHome ? '#top' : '/'} className="nav-logo" aria-label="Rokar POS Home">
           <Logo src="/logo.png" />
-          <span className="nav-tag-badge">OFFLINE POS</span>
         </a>
 
         <nav className="nav-links" aria-label="Primary">

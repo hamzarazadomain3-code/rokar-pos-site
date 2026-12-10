@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { usePageMeta } from '../hooks/usePageMeta';
 
 /**
  * The client guide page — /client-guide/
@@ -212,52 +213,16 @@ export default function ClientGuide() {
   }, []);
 
   /**
-   * This page's own title and social tags.
-   *
-   * The home page's tags are baked into index.html, and a client-rendered page
-   * cannot replace them by rendering a <title> — the browser keeps the FIRST
-   * title in the document. So the page sets them itself, and puts the old ones
-   * back when it goes away.
+   * This page's own title and social tags (see usePageMeta — the shell's tags
+   * are the first in the document, so they are updated in place, not appended).
    */
-  useEffect(() => {
-    const previousTitle = document.title;
-
-    const setMeta = (tag: 'meta' | 'link', selector: string, attrs: Record<string, string>) => {
-      let el = document.head.querySelector(selector);
-      if (!el) {
-        el = document.createElement(tag);
-        document.head.appendChild(el);
-      }
-      for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
-    };
-
-    document.title = `Client Guide (PDF) — Rokar POS ${manifest?.version || ''}`.trim();
-    setMeta('meta', 'meta[name="description"]', {
-      name: 'description',
-      content:
-        'Download the Rokar POS client guide as a PDF in English or Roman English, and search the whole guide in your browser.',
-    });
-    setMeta('meta', 'meta[property="og:title"]', {
-      property: 'og:title',
-      content: 'Rokar POS Client Guide (PDF)',
-    });
-    setMeta('meta', 'meta[property="og:description"]', {
-      property: 'og:description',
-      content:
-        'The printed guide for the shop owner and the cashier — every screen, step by step.',
-    });
-    setMeta('meta', 'meta[property="og:url"]', { property: 'og:url', content: PAGE_URL });
-    setMeta('meta', 'meta[property="og:type"]', { property: 'og:type', content: 'website' });
-    setMeta('meta', 'meta[property="og:image"]', {
-      property: 'og:image',
-      content: 'https://rokarpos.co.uk/og-cover.png',
-    });
-    setMeta('link', 'link[rel="canonical"]', { rel: 'canonical', href: PAGE_URL });
-
-    return () => {
-      document.title = previousTitle;
-    };
-  }, [manifest?.version]);
+  usePageMeta({
+    title: `Client Guide (PDF) — Rokar POS ${manifest?.version || ''}`.trim(),
+    description:
+      'Download the Rokar POS client guide as a PDF in English or Roman English, and search the whole guide in your browser.',
+    canonical: PAGE_URL,
+    ogImage: 'https://rokarpos.co.uk/og-cover.png',
+  });
 
   const needle = query.trim().toLowerCase();
 
@@ -290,20 +255,6 @@ export default function ClientGuide() {
 
   return (
     <>
-      <title>Client Guide (PDF) — Rokar POS {manifest?.version || ''}</title>
-      <meta
-        name="description"
-        content="Download the Rokar POS client guide as a PDF in English or Roman English, and search the whole guide in your browser."
-      />
-      <meta property="og:title" content="Rokar POS Client Guide (PDF)" />
-      <meta
-        property="og:description"
-        content="The printed guide for the shop owner and the cashier — every screen, step by step."
-      />
-      <meta property="og:url" content={PAGE_URL} />
-      <meta property="og:type" content="website" />
-      <link rel="canonical" href={PAGE_URL} />
-
       <main id="main" className="guide-page">
         <div className="container">
           <header className="guide-header">

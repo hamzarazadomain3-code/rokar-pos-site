@@ -1,5 +1,6 @@
 import { blogPosts } from '../content/blog';
 import BreadcrumbList from '../components/BreadcrumbList';
+import { usePageMeta } from '../hooks/usePageMeta';
 import './pages.css';
 
 const SITE = 'https://rokarpos.co.uk';
@@ -11,11 +12,30 @@ interface BlogPostProps {
 export default function BlogPost({ slug }: BlogPostProps) {
   const post = blogPosts.find((p) => p.slug === slug);
 
+  usePageMeta(
+    post
+      ? {
+          title: `${post.title} — Rokar POS`,
+          description: post.excerpt,
+          canonical: `${SITE}/blog/${post.slug}`,
+          ogType: 'article',
+          ogImage: `${SITE}/og-cover.png`,
+          extra: [
+            { attr: 'property', key: 'article:published_time', content: post.publishedAt },
+            { attr: 'property', key: 'article:modified_time', content: post.updatedAt },
+            { attr: 'property', key: 'article:section', content: post.category },
+          ],
+        }
+      : {
+          title: 'Article not found — Rokar POS',
+          canonical: `${SITE}/blog/${slug}`,
+          noindex: true,
+        },
+  );
+
   if (!post) {
     return (
       <section className="blog-post-page">
-        <title>Article not found — Rokar POS</title>
-        <meta name="robots" content="noindex" />
         <div className="container">
           <BreadcrumbList items={[{ label: 'Home', href: '/' }, { label: 'Blog', href: '/blog' }]} />
           <h1>Article not found</h1>
@@ -72,17 +92,6 @@ export default function BlogPost({ slug }: BlogPostProps) {
 
   return (
     <article className="blog-post-page" aria-labelledby="post-title">
-      <title>{`${post.title} — Rokar POS`}</title>
-      <meta name="description" content={post.excerpt} />
-      <link rel="canonical" href={pageUrl} />
-      <meta property="og:type" content="article" />
-      <meta property="og:title" content={post.title} />
-      <meta property="og:description" content={post.excerpt} />
-      <meta property="og:url" content={pageUrl} />
-      <meta property="article:published_time" content={post.publishedAt} />
-      <meta property="article:modified_time" content={post.updatedAt} />
-      <meta property="article:section" content={post.category} />
-
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}

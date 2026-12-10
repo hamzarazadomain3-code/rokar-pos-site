@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { usePageMeta } from '../hooks/usePageMeta';
 import {
   TUTORIAL_CHAPTERS,
   TUTORIALS_UPDATED,
@@ -125,6 +126,13 @@ export default function Tutorials() {
   const [voice, setVoice] = useState<TutorialVoice>('en');
   const copy = COPY[lang];
 
+  usePageMeta({
+    title: 'Tutorial Videos — Rokar POS',
+    description:
+      'Watch the Rokar POS tutorial video course: 14 chapters with an English or Roman Urdu voice-over, covering billing, stock, udhaar, reports and settings.',
+    canonical: PAGE_URL,
+  });
+
   const chooseLang = (next: 'en' | 'ro') => {
     setLang(next);
     setVoice(next === 'ro' ? 'ur' : 'en');
@@ -132,20 +140,6 @@ export default function Tutorials() {
 
   return (
     <>
-      <title>Tutorial Videos — Rokar POS</title>
-      <meta
-        name="description"
-        content="Watch the Rokar POS tutorial video course: 14 chapters with an English or Roman Urdu voice-over, covering billing, stock, udhaar, reports and settings."
-      />
-      <meta property="og:title" content="Rokar POS Tutorial Videos" />
-      <meta
-        property="og:description"
-        content="14 chapter-by-chapter lessons with an English or Roman Urdu voice-over."
-      />
-      <meta property="og:url" content={PAGE_URL} />
-      <meta property="og:type" content="website" />
-      <link rel="canonical" href={PAGE_URL} />
-
       <main id="main" className="guide-page tutorials-page">
         <div className="container">
           <header className="guide-header">

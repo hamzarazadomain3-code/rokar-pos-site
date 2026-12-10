@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { blogPosts, blogCategories } from '../content/blog';
 import BreadcrumbList from '../components/BreadcrumbList';
+import { usePageMeta } from '../hooks/usePageMeta';
 import './pages.css';
 
 const PAGE_URL = 'https://rokarpos.co.uk/blog';
@@ -14,6 +15,8 @@ export default function Blog() {
   const filtered = filter === 'All'
     ? blogPosts
     : blogPosts.filter((p) => p.category === filter);
+
+  usePageMeta({ title: PAGE_TITLE, description: PAGE_DESC, canonical: PAGE_URL });
 
   const breadcrumbData = {
     '@context': 'https://schema.org',
@@ -41,14 +44,6 @@ export default function Blog() {
 
   return (
     <section className="blog-page" aria-labelledby="blog-heading">
-      <title>{PAGE_TITLE}</title>
-      <meta name="description" content={PAGE_DESC} />
-      <link rel="canonical" href={PAGE_URL} />
-      <meta property="og:type" content="website" />
-      <meta property="og:title" content={PAGE_TITLE} />
-      <meta property="og:description" content={PAGE_DESC} />
-      <meta property="og:url" content={PAGE_URL} />
-
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbData) }}
