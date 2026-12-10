@@ -56,6 +56,12 @@
   display: inline-flex;
 }
 
+/* The default wordmark colour is the dark teal used on light surfaces; on the
+   dark header it was effectively invisible (the footer already had this fix). */
+.nav .logo-word {
+  color: var(--cream-hi);
+}
+
 .nav-links {
   display: flex;
   gap: 12px;

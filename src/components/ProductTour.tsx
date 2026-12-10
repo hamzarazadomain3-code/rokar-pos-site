@@ -4,7 +4,7 @@ import Icon from './Icon';
 import Reveal from './Reveal';
 import ThermalReceiptModal from './ThermalReceiptModal';
 import LiveBillingDemo from './LiveBillingDemo';
-import shotManifest from '../../public/screens/manifest.json';
+import shotManifest from '../screens/manifest.json';
 
 type ViewId = 'billing' | 'dashboard' | 'inventory' | 'udhaar' | 'purchases' | 'reports';
 
@@ -110,7 +110,7 @@ function shotSrc(shot: Shot): string {
 
 function shotDims(shot: Shot): { width: number; height: number } {
   const m = manifestShots.get(shot.id);
-  if (!m) throw new Error(`public/screens/manifest.json has no entry for "${shot.id}" — re-run npm run capture:screens`);
+  if (!m) throw new Error(`src/screens/manifest.json has no entry for "${shot.id}" - re-run npm run capture:screens`);
   return { width: m.width, height: m.height };
 }
 

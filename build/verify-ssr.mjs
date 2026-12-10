@@ -159,7 +159,9 @@ try {
   //   3. the "sample data" caption is present — these pictures are of a demo
   //      database, and nobody should be able to mistake one for a real shop.
   const shotsDir = fileURLToPath(new URL('../public/screens/', import.meta.url));
-  const manifest = JSON.parse(readFileSync(path.join(shotsDir, 'manifest.json'), 'utf8'));
+  const manifest = JSON.parse(
+    readFileSync(fileURLToPath(new URL('../src/screens/manifest.json', import.meta.url)), 'utf8'),
+  );
   const manifestFiles = new Set(manifest.shots.map((s) => s.file));
 
   const referenced = [...html.matchAll(/src="\/screens\/([^"]+)"/g)].map((m) => m[1]);
