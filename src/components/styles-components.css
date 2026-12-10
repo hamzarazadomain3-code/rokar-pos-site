@@ -218,6 +218,14 @@
   .nav-web-btn {
     margin-left: auto;
   }
+  /* Four items do not fit on a 390px bar with the word "Download"; the icon is
+     still a download arrow, and the link keeps an accessible name. */
+  .nav-cta {
+    padding: 9px 10px;
+  }
+  .nav-cta span {
+    display: none;
+  }
 }
 
 /* ============ Hero ============ */

@@ -84,7 +84,12 @@ export default function Navbar() {
             <span className="nav-web-short">Browser</span>
           </a>
 
-          <a className="btn btn-primary nav-cta" href={DOWNLOAD_URL}>
+          <a
+            className="btn btn-primary nav-cta"
+            href={DOWNLOAD_URL}
+            aria-label="Download Rokar POS"
+            title="Download Rokar POS"
+          >
             <Icon name="download" size={17} />
             <span>Download</span>
           </a>
