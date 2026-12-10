@@ -21,27 +21,27 @@
   "nav": {
     "links": [
       {
-        "href": "#features",
+        "href": "/#features",
         "label": "Features"
       },
       {
-        "href": "#tour",
+        "href": "/#tour",
         "label": "Live Tour"
       },
       {
-        "href": "#industries",
+        "href": "/#industries",
         "label": "Industries"
       },
       {
-        "href": "#how",
+        "href": "/#how",
         "label": "How it works"
       },
       {
-        "href": "#pricing",
+        "href": "/#pricing",
         "label": "Pricing"
       },
       {
-        "href": "#download",
+        "href": "/#download",
         "label": "Download"
       },
       {
@@ -636,7 +636,7 @@
       "date": "2026-11-12",
       "title": "WhatsApp QR code fix — QR now stays visible until scanned, version bump to 2.25.0",
       "notes": [
-        "WhatsApp QR code ab properly visible rehta hai jab tak scan na ho jaye (pehle 1-3 second mein gayab ho jata tha).",
+        "WhatsApp QR code ab properly visible rehta hai jab tak scan na ho jaye (pehle scan se pehle hi gayab ho jata tha).",
         "QR code ab tab tak dikhta rahega jab tak: WhatsApp connect na ho jaye, ya user Rescan QR na dabaye.",
         "Polling interval 10 second kiya gaya taake unnecessary refresh na ho.",
         "Version bump 2.24.0 -> 2.25.0 taake clients auto-update paayein."

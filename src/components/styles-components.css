@@ -2732,6 +2732,48 @@
   }
 }
 
+/* Crawlable links to the full industry pages (the tabs are buttons). */
+.ind-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin: -12px 0 26px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.ind-pages span {
+  font-weight: 700;
+  color: var(--charcoal-soft);
+}
+
+.ind-pages a {
+  color: var(--muted);
+  border-bottom: 1px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.ind-pages a:hover {
+  color: var(--teal);
+  border-color: var(--teal-accent);
+}
+
+.ind-page-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--teal);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ind-page-link:hover {
+  color: var(--teal-bright);
+}
+
 /* ---- Pricing 3 Packages Grid ---- */
 .pricing-cards-grid {
   display: grid;

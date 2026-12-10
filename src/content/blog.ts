@@ -14,7 +14,7 @@ export interface BlogPost {
 export const blogPosts: BlogPost[] = [
   {
     slug: 'udhaar-khata-management-guide',
-    title: 'Udhaar Khata Kaise Manage Karein ??? Complete Guide for Pakistani Shopkeepers',
+    title: 'Udhaar Khata Kaise Manage Karein — Complete Guide for Pakistani Shopkeepers',
     excerpt: 'Learn how to properly manage customer credit (udhaar) using digital tools. Stop losing money to forgotten debts and streamline your collections.',
     category: 'Business Management',
     readTime: '8 min',
@@ -24,7 +24,7 @@ export const blogPosts: BlogPost[] = [
     tags: ['udhaar', 'khata', 'credit management', 'collections', 'small business'],
     content: `
 <h2>Introduction: The Udhaar Problem</h2>
-<p>Every shopkeeper in Pakistan knows the pain of <strong>udhaar (credit/khata)</strong>. Customers promise to pay "next week" or "after Eid" ??? but weeks turn into months, and suddenly you're looking at lakhs in unpaid dues. Paper registers get lost, pages tear, and you can never quickly answer "kitna baqi hai?"</p>
+<p>Every shopkeeper in Pakistan knows the pain of <strong>udhaar (credit/khata)</strong>. Customers promise to pay "next week" or "after Eid" — but weeks turn into months, and suddenly you're looking at lakhs in unpaid dues. Paper registers get lost, pages tear, and you can never quickly answer "kitna baqi hai?"</p>
 
 <p>This guide shows you how to move from paper-based chaos to a digital system that <strong>never forgets</strong>, sends <strong>automatic WhatsApp reminders</strong>, and gives you the <strong>exact outstanding amount</strong> in one click.</p>
 
@@ -43,14 +43,14 @@ export const blogPosts: BlogPost[] = [
 <p>In Rokar POS, every customer gets a <code>credit_limit</code>. When they hit it, the system <strong>blocks new credit sales</strong> automatically. No more "accidentally" giving Rs 50,000 credit to someone who already owes Rs 80,000.</p>
 
 <h3>2. One-Click WhatsApp Reminders</h3>
-<p>From the customer ledger, tap the WhatsApp icon. The app generates a polite message with the exact amount, due date, and a payment link. Customer gets it instantly ??? no awkward calls needed.</p>
+<p>From the customer ledger, tap the WhatsApp icon. The app generates a polite message with the exact amount, due date, and a payment link. Customer gets it instantly — no awkward calls needed.</p>
 
 <h3>3. Ageing Report (30/60/90 Days)</h3>
 <p>The dashboard shows a colour-coded ageing bucket:
 <ul>
-  <li><span style="color:green">Green (0-30 days)</span> ??? Current, just remind</li>
-  <li><span style="color:orange">Orange (31-60 days)</span> ??? Follow up this week</li>
-  <li><span style="color:red">Red (60+ days)</span> ??? Visit personally or escalate</li>
+  <li><span style="color:#15803d">Green (0-30 days)</span> — Current, just remind</li>
+  <li><span style="color:#b45309">Orange (31-60 days)</span> — Follow up this week</li>
+  <li><span style="color:#b91c1c">Red (60+ days)</span> — Visit personally or escalate</li>
 </ul>
 </p>
 
@@ -60,21 +60,21 @@ export const blogPosts: BlogPost[] = [
 <h2>Step-by-Step: Setting Up Digital Udhaar in Rokar POS</h2>
 
 <ol>
-  <li><strong>Add Customer:</strong> Go to Customers ??? Add New ??? Enter name, phone, address</li>
-  <li><strong>Set Credit Limit:</strong> Edit customer ??? Credit Limit ??? Enter max amount (e.g., 50,000)</li>
+  <li><strong>Add Customer:</strong> Go to Customers → Add New → Enter name, phone, address</li>
+  <li><strong>Set Credit Limit:</strong> Edit customer → Credit Limit → Enter max amount (e.g., 50,000)</li>
   <li><strong>Opening Balance:</strong> If migrating from paper, enter current outstanding as "Opening Balance"</li>
-  <li><strong>Start Billing:</strong> When customer says "udhaar kar do", select "Credit" payment ??? System auto-checks limit</li>
-  <li><strong>Collect Payment:</strong> Customer pays ??? Go to Customer ??? Receive Payment ??? WhatsApp receipt auto-sent</li>
-  <li><strong>Weekly Review:</strong> Dashboard ??? Ageing Report ??? Filter by 60+ days ??? WhatsApp reminders or visit</li>
+  <li><strong>Start Billing:</strong> When customer says "udhaar kar do", select "Credit" payment → System auto-checks limit</li>
+  <li><strong>Collect Payment:</strong> Customer pays → Go to Customer → Receive Payment → WhatsApp receipt auto-sent</li>
+  <li><strong>Weekly Review:</strong> Dashboard → Ageing Report → Filter by 60+ days → WhatsApp reminders or visit</li>
 </ol>
 
 <h2>Pro Tips from Pakistani Shopkeepers</h2>
 <blockquote>
-  "Main har haftay Friday ko ageing report check karta hoon. Jo 60+ days hain, unko Saturday visit karta hoon. 3 mahine mein Rs 2.3 lakh recover kiye." ??? Asif, Kirana Store, Lahore
+  "Main har haftay Friday ko ageing report check karta hoon. Jo 60+ days hain, unko Saturday visit karta hoon. 3 mahine mein Rs 2.3 lakh recover kiye." — Asif, Kirana Store, Lahore
 </blockquote>
 
 <blockquote>
-  "WhatsApp reminder se 80% log khud pay kar dete hain. Call karne ki zarurat hi nahi padti." ??? Dr. Naveed, Medical Store, Faisalabad
+  "WhatsApp reminder se 80% log khud pay kar dete hain. Call karne ki zarurat hi nahi padti." — Dr. Naveed, Medical Store, Faisalabad
 </blockquote>
 
 <h2>Common Mistakes to Avoid</h2>
@@ -86,14 +86,14 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h2>Ready to Digitize Your Udhaar?</h2>
-<p>Rokar POS ka Windows installer free hai — koi card nahi, koi signup nahi. Use karne ke liye ek baar lifetime licence khareedein, phir koi renewal fee nahi. Setup 30 minute. Browser version par pehle 7 din ka free trial milta hai. <a href="#download" style="color:var(--teal); font-weight:600">Download karein ???</a></p>
+<p>Rokar POS ka Windows installer free hai — koi card nahi, koi signup nahi. Use karne ke liye ek baar lifetime licence khareedein, phir koi renewal fee nahi. Setup 30 minute. Browser version par pehle 7 din ka free trial milta hai. <a href="/#download" style="color:var(--teal); font-weight:600">Download karein →</a></p>
 
-<p><strong>Need help?</strong> WhatsApp us for free remote setup: <a href="https://wa.me/923001234567?text=Assalam%20o%20Alaikum%20Rokar%20POS%20team,%20mujhe%20udhaar%20khata%20setup%20chahiye" style="color:var(--teal); font-weight:600">Click to chat ???</a></p>
+<p><strong>Need help?</strong> WhatsApp us for free remote setup: <a href="https://wa.me/923706863313?text=Assalam%20o%20Alaikum%20Rokar%20POS%20team,%20mujhe%20udhaar%20khata%20setup%20chahiye" style="color:var(--teal); font-weight:600">Click to chat →</a></p>
 `
   },
   {
     slug: 'best-pos-software-pakistan-2026',
-    title: 'Kirana Store Ke Liye Best Billing Software 2026 ??? Comparison & Buying Guide',
+    title: 'Kirana Store Ke Liye Best Billing Software 2026 — Comparison & Buying Guide',
     excerpt: 'Confused between Rokar POS, cloud POS, and Excel? This guide compares all options for kirana stores, medical shops, and bakeries in Pakistan.',
     category: 'Buying Guide',
     readTime: '10 min',
@@ -103,7 +103,7 @@ export const blogPosts: BlogPost[] = [
     tags: ['pos software', 'kirana', 'billing software', 'comparison', 'pakistan'],
     content: `
 <h2>Choosing the Right POS for Your Kirana Store</h2>
-<p>With dozens of options claiming to be "the best", how do you choose? This guide breaks down the <strong>real differences</strong> between Rokar POS, cloud-based POS, Excel, and manual registers ??? specifically for Pakistani kirana/medical/bakery shops.</</p>
+<p>With dozens of options claiming to be "the best", how do you choose? This guide breaks down the <strong>real differences</strong> between Rokar POS, cloud-based POS, Excel, and manual registers - specifically for Pakistani kirana/medical/bakery shops.</p>
 
 <h2>Quick Comparison Table</h2>
 <table>
@@ -114,10 +114,10 @@ export const blogPosts: BlogPost[] = [
     <tr><td>Internet Required</td><td>No (billing chalti rehti hai)</td><td>Yes (always)</td><td>No</td><td>No</td></tr>
     <tr><td>Udhaar/Khata</td><td>Built-in + limits + WhatsApp</td><td>Basic</td><td>Manual formulas</td><td>Paper</td></tr>
     <tr><td>Stock Audit</td><td>Real-time + barcode</td><td>Yes</td><td>Manual</td><td>Physical count</td></tr>
-    <tr><td>Thermal Printing</td><td>58/80mm + A4</td><td>Yes (often extra)</td><td>???</td><td>???</td></tr>
+    <tr><td>Thermal Printing</td><td>58/80mm + A4</td><td>Yes (often extra)</td><td>No</td><td>No</td></tr>
     <tr><td>Monthly Cost</td><td>PKR 0 (one-time)</td><td>PKR 2,000-5,000/mo</td><td>Free</td><td>Free</td></tr>
     <tr><td>Data Privacy</td><td>Local only</td><td>Cloud server</td><td>Local file</td><td>Paper</td></tr>
-    <tr><td>Load-shedding Proof</td><td>??? Billing continues</td><td>??? Stops working</td><td>???</td><td>???</td></tr>
+    <tr><td>Load-shedding Proof</td><td>✓ Billing continues</td><td>✗ Stops working</td><td>✓</td><td>✓</td></tr>
     <tr><td>Setup Time</td><td>30 min</td><td>Hours + training</td><td>Hours</td><td>Minutes</td></tr>
   </tbody>
 </table>
@@ -137,7 +137,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h3>3. One-Time Payment, Not Rent</h3>
-<p>Cloud POS charges PKR 2,000-5,000/month forever. That's PKR 24,000-60,000/year. Rokar POS is <strong>one-time purchase</strong> ??? pay once, use forever. Free updates included. No annual renewal.</p>
+<p>Cloud POS charges PKR 2,000-5,000/month forever. That's PKR 24,000-60,000/year. Rokar POS is <strong>one-time purchase</strong> — pay once, use forever. Free updates included. No annual renewal.</p>
 
 <h3>4. Real Udhaar Management (Not Just a Ledger)</h3>
 <p>Most POS just show a balance. Rokar POS adds:
@@ -150,7 +150,7 @@ export const blogPosts: BlogPost[] = [
 </p>
 
 <h3>5. Free WhatsApp Setup Support</h3>
-<p>We don't just sell software. Our team connects via AnyDesk/TeamViewer and sets up your products, printers, and udhaar limits ??? <strong>free</strong>. Most cloud POS charge PKR 5,000+ for setup.</p>
+<p>We don't just sell software. Our team connects via AnyDesk/TeamViewer and sets up your products, printers, and udhaar limits — <strong>free</strong>. Most cloud POS charge PKR 5,000+ for setup.</p>
 
 <h2>When to Choose What</h2>
 <h3>Choose Rokar POS if:</h3>
@@ -164,7 +164,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Choose Cloud POS if:</h3>
 <ul>
-  <li>Aapko shaklon ke darmiyan stock live sync karwana hai (Rokar POS ye nahi karta)</li>
+  <li>Aapko shakhon ke darmiyan stock live sync karwana hai (Rokar POS ye nahi karta)</li>
   <li>You have reliable 24/7 internet and backup power</li>
   <li>You're okay with monthly subscription forever</li>
 </ul>
@@ -187,13 +187,13 @@ export const blogPosts: BlogPost[] = [
 <h2>Final Recommendation</h2>
 <p>Zyadatar Pakistani kirana, medical aur bakery shops ke liye <strong>Rokar POS behtar fit baithta hai:</strong> ek baar payment, internet se azaad billing, Pakistan ke liye banaya gaya, aur free remote setup.</p>
 
-<p><strong>Pehle chala kar dekhein:</strong> <a href="#download" style="color:var(--teal); font-weight:600">Windows installer lein ???</a></p>
+<p><strong>Pehle chala kar dekhein:</strong> <a href="/#download" style="color:var(--teal); font-weight:600">Windows installer lein →</a></p>
 `
   },
   {
     slug: 'offline-vs-online-pos-pakistan',
-    title: 'Offline POS vs Online POS ??? Pakistan Ke Liye Kya Behtar Hai?',
-    excerpt: 'Load-shedding, internet outages, and data privacy ??? we break down the real trade-offs between offline and cloud POS for Pakistani businesses.',
+    title: 'Offline POS vs Online POS — Pakistan Ke Liye Kya Behtar Hai?',
+    excerpt: 'Load-shedding, internet outages, and data privacy — we break down the real trade-offs between offline and cloud POS for Pakistani businesses.',
     category: 'Technology',
     readTime: '7 min',
     publishedAt: '2026-09-25',
@@ -203,10 +203,10 @@ export const blogPosts: BlogPost[] = [
     content: `
 <h2>The Core Question</h2>
 <p>"Should I get a cloud POS that needs internet, or an offline POS that runs on my PC?"</p>
-<p>For Pakistani businesses, this isn't theoretical ??? it's about <strong>whether you can bill customers during load-shedding</strong>.</p>
+<p>For Pakistani businesses, this isn't theoretical — it's about <strong>whether you can bill customers during load-shedding</strong>.</p>
 
 <h2>What "Offline" Actually Means</h2>
-<p><strong>Offline POS (Rokar POS):</strong> The database, billing engine, reports, udhaar, inventory ??? sab aap ke PC ke SQLite database par chalta hai. Daily kaam ke liye internet ki zarurat nahi parti.</p>
+<p><strong>Offline POS (Rokar POS):</strong> The database, billing engine, reports, udhaar, inventory — sab aap ke PC ke SQLite database par chalta hai. Daily kaam ke liye internet ki zarurat nahi parti.</p>
 <p><strong>Cloud POS with "offline mode":</strong> Usually means you can bill for a few hours, but data syncs later. If internet is down for hours (common in Pakistan), you hit limits: can't verify stock, can't process payments, can't access reports.</p>
 
 <h2>Load-Shedding Reality in Pakistan</h2>
@@ -214,16 +214,16 @@ export const blogPosts: BlogPost[] = [
   <thead><tr><th>Scenario</th><th>Rokar POS (Offline)</th><th>Cloud POS</th></tr>
   </thead>
   <tbody>
-    <tr><td>Load-shedding / internet outage</td><td>??? Billing continues</td><td>?????? Limited/Offline mode</td></tr>
-    <tr><td>Long outage (storms/floods)</td><td>??? Billing continues</td><td>??? Cannot bill</td></tr>
-    <tr><td>Internet fluctuations</td><td>??? Unaffected</td><td>?????? Sync issues, errors</td></tr>
+    <tr><td>Load-shedding / internet outage</td><td>✓ Billing continues</td><td>⚠ Limited/Offline mode</td></tr>
+    <tr><td>Long outage (storms/floods)</td><td>✓ Billing continues</td><td>✗ Cannot bill</td></tr>
+    <tr><td>Internet fluctuations</td><td>✓ Unaffected</td><td>⚠ Sync issues, errors</td></tr>
     <tr><td>Mobile data backup</td><td>Not needed</td><td>Required (extra cost)</td></tr>
   </tbody>
 </table>
 
 <h2>Data Privacy: Who Owns Your Customer Data?</h2>
 <p><strong>Offline (Rokar POS):</strong> Aap ka database file (<code>pos.db</code>) aap ke PC par hai. Sirf licence ke liye shop ka naam, phone aur payment details server par jaate hain — baaqi sab kuch aap ke machine par rehta hai.</p>
-<p><strong>Cloud POS:</strong> All data lives on their servers. You're trusting them with your entire business intelligence. If they get hacked, go bankrupt, or change terms ??? your data is at risk.</p>
+<p><strong>Cloud POS:</strong> All data lives on their servers. You're trusting them with your entire business intelligence. If they get hacked, go bankrupt, or change terms — your data is at risk.</p>
 
 <h2>Cost Over 3 Years</h2>
 <table>
@@ -238,7 +238,7 @@ export const blogPosts: BlogPost[] = [
 </table>
 
 <h2>When Cloud POS Makes Sense</h2>
-<p>Jab aapko shaklon ke darmiyan stock live sync chahiye ya har data cloud par rakhna hai — tab cloud POS kaam aata hai. Rokar POS ye nahi karta: uska data aap ke PC par rehta hai.</p>
+<p>Jab aapko shakhon ke darmiyan stock live sync chahiye ya har data cloud par rakhna hai — tab cloud POS kaam aata hai. Rokar POS ye nahi karta: uska data aap ke PC par rehta hai.</p>
 
 <h2>Verdict for Pakistan</h2>
 <p><strong>Zyadatar Pakistani shops ke liye Offline POS (Rokar POS) behtar hai.</strong></p>
@@ -249,12 +249,12 @@ export const blogPosts: BlogPost[] = [
   <li>Monthly rent (cloud) vs one-time ownership (offline)</li>
 </ul>
 
-<p><strong>Windows installer lein — install ke baad billing bina internet ke chalti hai:</strong> <a href="#download" style="color:var(--teal); font-weight:600">Download ???</a></p>
+<p><strong>Windows installer lein — install ke baad billing bina internet ke chalti hai:</strong> <a href="/#download" style="color:var(--teal); font-weight:600">Download →</a></p>
 `
   },
   {
     slug: 'barcode-scanner-setup-pos',
-    title: 'Barcode Scanner POS Software Mein Kaise Chalayein ??? Step by Step',
+    title: 'Barcode Scanner POS Software Mein Kaise Chalayein — Step by Step',
     excerpt: 'USB/Bluetooth barcode scanner Rokar POS mein kaise chalate hain — keyboard-wedge, serial aur wireless setup ke saath.',
     category: 'Hardware',
     readTime: '6 min',
@@ -264,14 +264,14 @@ export const blogPosts: BlogPost[] = [
     tags: ['barcode scanner', 'hardware', 'setup', 'usb', 'bluetooth'],
     content: `
 <h2>Barcode Scanner Setup in 3 Steps</h2>
-<p>Most barcode scanners work instantly with Rokar POS ??? no drivers, no config. Here's how to verify and troubleshoot.</p>
+<p>Most barcode scanners work instantly with Rokar POS — no drivers, no config. Here's how to verify and troubleshoot.</p>
 
 <h2>Step 1: Identify Your Scanner Type</h2>
 <table>
   <thead><tr><th>Type</th><th>How It Works</th><th>Setup</th></tr>
   <tbody>
-    <tr><td><strong>USB Keyboard-Wedge</strong> (Most common)</td><td>Acts like a keyboard ??? scans type into any text field</td><td>Plug in ??? Works instantly</td></tr>
-    <tr><td><strong>Bluetooth Wireless</strong></td><td>Pairs with Windows ??? acts like keyboard</td><td>Pair in Windows Settings ??? Works</td></tr>
+    <tr><td><strong>USB Keyboard-Wedge</strong> (Most common)</td><td>Acts like a keyboard — scans type into any text field</td><td>Plug in → Works instantly</td></tr>
+    <tr><td><strong>Bluetooth Wireless</strong></td><td>Pairs with Windows — acts like keyboard</td><td>Pair in Windows Settings → Works</td></tr>
     <tr><td><strong>Serial (RS-232)</strong></td><td>Needs COM port driver</td><td>Rokar POS serial port nahi padhta — keyboard-wedge wala scanner lein</td></tr>
     <tr><td><strong>2D Imager / Camera</strong></td><td>Reads QR, DataMatrix, damaged codes</td><td>Usually keyboard-wedge USB</td></tr>
   </tbody>
@@ -281,14 +281,14 @@ export const blogPosts: BlogPost[] = [
 <ol>
   <li>Open Notepad</li>
   <li>Scan any barcode (product box, book ISBN)</li>
-  <li>If numbers appear in Notepad ??? <strong>Scanner works!</strong></li>
-  <li>If nothing appears ??? Check connection, drivers, or pair via Bluetooth</li>
+  <li>If numbers appear in Notepad — <strong>Scanner works!</strong></li>
+  <li>If nothing appears — Check connection, drivers, or pair via Bluetooth</li>
 </ol>
 
 <h2>Step 3: Test in Rokar POS</h2>
 <ol>
-  <li>Open Rokar POS ??? Billing screen</li>
-  <li>Click in the search/barcode field (or just start scanning ??? field auto-focuses)</li>
+  <li>Open Rokar POS — Billing screen</li>
+  <li>Click in the search/barcode field (or just start scanning — field auto-focuses)</li>
   <li>Scan a product barcode</li>
   <li>Product should appear in the bill instantly</li>
 </ol>
@@ -297,7 +297,7 @@ export const blogPosts: BlogPost[] = [
 <h3>Scanner beeps but nothing appears</h3>
 <ul>
   <li>Check if the billing search field is focused (press Tab or click it)</li>
-  <li>Some scanners need "Enter" suffix ??? check scanner manual for "Add CR/LF"</li>
+  <li>Some scanners need "Enter" suffix — check scanner manual for "Add CR/LF"</li>
   <li>Try scanning into Notepad first to verify</li>
 </ul>
 
@@ -311,7 +311,7 @@ export const blogPosts: BlogPost[] = [
 <h3>Bluetooth scanner disconnects</h3>
 <ul>
   <li>Windows Bluetooth power management turns it off to save battery</li>
-  <li>Fix: Device Manager ??? Bluetooth ??? Properties ??? Power Management ??? Uncheck "Allow computer to turn off this device"</li>
+  <li>Fix: Device Manager → Bluetooth → Properties → Power Management → Uncheck "Allow computer to turn off this device"</li>
 </ul>
 
 <h2>Recommended Scanners for Pakistan (2026)</h2>
@@ -338,12 +338,12 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Need Help?</h2>
 <p>Our team does <strong>free remote setup</strong> via AnyDesk. We'll configure your scanner and printer together.</p>
-<p><a href="https://wa.me/923001234567?text=Assalam%20o%20Alaikum%20Rokar%20POS%20team,%20mujhe%20barcode%20scanner%20setup%20chahiye" style="color:var(--teal); font-weight:600">WhatsApp for Free Setup ???</a></p>
+<p><a href="https://wa.me/923706863313?text=Assalam%20o%20Alaikum%20Rokar%20POS%20team,%20mujhe%20barcode%20scanner%20setup%20chahiye" style="color:var(--teal); font-weight:600">WhatsApp for Free Setup →</a></p>
 `
   },
   {
     slug: 'free-pos-software-pakistan-small-business',
-    title: 'Small Business Ke Liye Free POS Software Pakistan ??? Reality Check',
+    title: 'Small Business Ke Liye Free POS Software Pakistan — Reality Check',
     excerpt: 'Is "free POS" really free? We expose the hidden costs of free tiers, trials, and open-source POS for Pakistani small businesses.',
     category: 'Buying Guide',
     readTime: '8 min',
@@ -352,7 +352,7 @@ export const blogPosts: BlogPost[] = [
     author: 'Rokar POS Team',
     tags: ['free pos', 'small business', 'hidden costs', 'trials', 'pakistan'],
     content: `
-<h2>"Free POS" ??? Too Good to Be True?</h2>
+<h2>"Free POS" — Too Good to Be True?</h2>
 <p>Search "free POS software Pakistan" and you'll find dozens of options. But <strong>free usually means one of three things:</strong></p>
 
 <h2>The Three Types of "Free"</h2>
@@ -362,7 +362,7 @@ export const blogPosts: BlogPost[] = [
   <li><strong>What's free:</strong> Basic billing, maybe 50 products</li>
   <li><strong>What costs:</strong> Udhaar, stock audit, multiple users, thermal printing, reports, API access</li>
   <li><strong>Real cost:</strong> PKR 2,000-5,000/month once you need real features</li>
-  <li><strong>Trap:</strong> Your data is locked in their cloud ??? exporting is hard/impossible</li>
+  <li><strong>Trap:</strong> Your data is locked in their cloud — exporting is hard/impossible</li>
 </ul>
 
 <h3>2. Open Source POS (e.g., Odoo Community, UniCenta)</h3>
@@ -374,7 +374,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>3. Free Download, One-Time Licence (Rokar POS Model)</h3>
 <ul>
-  <li><strong>What's free:</strong> <strong>The download</strong> ??? all features, unlimited products, udhaar, reports, printing</li>
+  <li><strong>What's free:</strong> <strong>The download</strong> — all features, unlimited products, udhaar, reports, printing</li>
   <li><strong>Licence:</strong> One-time payment, lifetime — koi renewal fee nahi</li>
   <li><strong>Browser version:</strong> Sign up kar ke 7 din ka free trial milta hai, phir wahi account</li>
   <li><strong>No lock-in:</strong> Your data stays in SQLite on your PC. Export to Excel anytime.</li>
@@ -398,15 +398,15 @@ export const blogPosts: BlogPost[] = [
 <h2>What You Actually Need (Checklist)</h2>
 <p>A small shop in Pakistan needs:</p>
 <ul>
-  <li>??? Offline billing (load-shedding proof)</li>
-  <li>??? Udhaar/khata with limits & WhatsApp reminders</li>
-  <li>??? Thermal receipt printing (58mm/80mm)</li>
-  <li>??? Barcode scanning</li>
-  <li>??? Stock audit & low-stock alerts</li>
-  <li>??? Daily profit report</li>
-  <li>??? Excel export for accountant</li>
-  <li>??? Data stays on YOUR PC</li>
-  <li>??? No monthly rent</li>
+  <li>✓ Offline billing (load-shedding proof)</li>
+  <li>✓ Udhaar/khata with limits &amp; WhatsApp reminders</li>
+  <li>✓ Thermal receipt printing (58mm/80mm)</li>
+  <li>✓ Barcode scanning</li>
+  <li>✓ Stock audit &amp; low-stock alerts</li>
+  <li>✓ Daily profit report</li>
+  <li>✓ Excel export for accountant</li>
+  <li>✓ Data stays on YOUR PC</li>
+  <li>✓ No monthly rent</li>
 </ul>
 
 <h2>Rokar POS: The Honest "Free" Option</h2>
@@ -414,12 +414,12 @@ export const blogPosts: BlogPost[] = [
 
 <p><strong>Compare yourself:</strong></p>
 <ul>
-  <li>Windows installer lein ??? saare features unlocked, koi feature gate nahi</li>
-  <li>Try a cloud POS free tier ??? Hit feature walls in 30 minutes</li>
+  <li>Windows installer lein — saare features unlocked, koi feature gate nahi</li>
+  <li>Try a cloud POS free tier — Hit feature walls in 30 minutes</li>
   <li>Decide based on reality, not marketing</li>
 </ul>
 
-<p><strong>Install karein aur khud dekhein:</strong> <a href="#download" style="color:var(--teal); font-weight:600">Windows installer lein ???</a></p>
+<p><strong>Install karein aur khud dekhein:</strong> <a href="/#download" style="color:var(--teal); font-weight:600">Windows installer lein →</a></p>
 `
   },
 ];

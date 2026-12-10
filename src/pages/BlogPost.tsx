@@ -1,26 +1,36 @@
-import { useEffect, useState } from 'react';
-import { Link, useLocation, useParams } from 'wouter';
 import { blogPosts } from '../content/blog';
 import BreadcrumbList from '../components/BreadcrumbList';
+import './pages.css';
 
-export default function BlogPost() {
-  const [, navigate] = useLocation();
-  const params = useParams();
-  const slug = params?.slug;
+const SITE = 'https://rokarpos.co.uk';
 
+interface BlogPostProps {
+  slug: string;
+}
+
+export default function BlogPost({ slug }: BlogPostProps) {
   const post = blogPosts.find((p) => p.slug === slug);
-  const [loaded, setLoaded] = useState(false);
 
-  useEffect(() => {
-    if (!post) {
-      navigate('/blog');
-      return;
-    }
-    window.scrollTo(0, 0);
-    setLoaded(true);
-  }, [post, navigate]);
+  if (!post) {
+    return (
+      <section className="blog-post-page">
+        <title>Article not found — Rokar POS</title>
+        <meta name="robots" content="noindex" />
+        <div className="container">
+          <BreadcrumbList items={[{ label: 'Home', href: '/' }, { label: 'Blog', href: '/blog' }]} />
+          <h1>Article not found</h1>
+          <p className="muted">
+            Ye article maujood nahi hai. Saare articles blog page par dekh sakte hain.
+          </p>
+          <a href="/blog" className="btn btn-primary">
+            ← Back to all articles
+          </a>
+        </div>
+      </section>
+    );
+  }
 
-  if (!post || !loaded) return null;
+  const pageUrl = `${SITE}/blog/${post.slug}`;
 
   const structuredData = {
     '@context': 'https://schema.org',
@@ -38,14 +48,14 @@ export default function BlogPost() {
       name: 'Rokar POS',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://rokarpos.com/logo.png',
+        url: `${SITE}/logo.png`,
       },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': typeof window !== 'undefined' ? window.location.href : '',
+      '@id': pageUrl,
     },
-    image: 'https://rokarpos.com/og-cover.png',
+    image: `${SITE}/og-cover.png`,
     keywords: post.tags.join(', '),
     articleSection: post.category,
   };
@@ -54,14 +64,25 @@ export default function BlogPost() {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://rokarpos.com/' },
-      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://rokarpos.com/blog' },
-      { '@type': 'ListItem', position: 3, name: post.title, item: `https://rokarpos.com/blog/${post.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE}/blog` },
+      { '@type': 'ListItem', position: 3, name: post.title, item: pageUrl },
     ],
   };
 
   return (
     <article className="blog-post-page" aria-labelledby="post-title">
+      <title>{`${post.title} — Rokar POS`}</title>
+      <meta name="description" content={post.excerpt} />
+      <link rel="canonical" href={pageUrl} />
+      <meta property="og:type" content="article" />
+      <meta property="og:title" content={post.title} />
+      <meta property="og:description" content={post.excerpt} />
+      <meta property="og:url" content={pageUrl} />
+      <meta property="article:published_time" content={post.publishedAt} />
+      <meta property="article:modified_time" content={post.updatedAt} />
+      <meta property="article:section" content={post.category} />
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
@@ -70,13 +91,12 @@ export default function BlogPost() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbData) }}
       />
-      <BreadcrumbList items={[
-        { label: 'Home', href: '/' },
-        { label: 'Blog', href: '/blog' },
-        { label: post.title, href: `/blog/${post.slug}` },
-      ]} />
-
       <div className="container">
+        <BreadcrumbList items={[
+          { label: 'Home', href: '/' },
+          { label: 'Blog', href: '/blog' },
+          { label: post.title, href: `/blog/${post.slug}` },
+        ]} />
         <header className="blog-post-header">
           <span className="blog-category">{post.category}</span>
           <h1 id="post-title">{post.title}</h1>
@@ -86,15 +106,15 @@ export default function BlogPost() {
             </time>
             {post.updatedAt !== post.publishedAt && (
               <>
-                <span aria-hidden="true">??</span>
+                <span aria-hidden="true">·</span>
                 <time dateTime={post.updatedAt}>
                   Updated {new Date(post.updatedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}
                 </time>
               </>
             )}
-            <span aria-hidden="true">??</span>
+            <span aria-hidden="true">·</span>
             <span>{post.readTime} read</span>
-            <span aria-hidden="true">??</span>
+            <span aria-hidden="true">·</span>
             <span className="blog-author">By {post.author}</span>
           </div>
         </header>
@@ -112,9 +132,9 @@ export default function BlogPost() {
             ))}
           </div>
           <nav aria-label="Blog navigation">
-            <Link href="/blog" className="btn btn-ghost">
-              ??? Back to All Articles
-            </Link>
+            <a href="/blog" className="btn btn-ghost-dark">
+              ← Back to All Articles
+            </a>
           </nav>
         </footer>
       </div>

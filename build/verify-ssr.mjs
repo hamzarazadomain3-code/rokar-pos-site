@@ -231,6 +231,39 @@ try {
   check('max-image-preview requested', shell.includes('max-image-preview:large'));
   check('jsonld placeholder present for the build plugin', shell.includes('<!--@seo:jsonld-->'));
 
+  // --- The blog and the industry pages --------------------------------
+  // These components were written months ago but never mounted, so /blog and
+  // /industry/* served the home page. Rendering them here keeps that from
+  // silently happening again: the routes are now tested, not just declared.
+  const { blogPosts } = await server.ssrLoadModule('/src/content/blog.ts');
+  const { default: Blog } = await server.ssrLoadModule('/src/pages/Blog.tsx');
+  const blogHtml = renderToString(createElement(Blog));
+  check('blog index renders', blogHtml.length > 2000, `${blogHtml.length} chars`);
+  check('blog index has exactly one <h1>', (blogHtml.match(/<h1[\s>]/g) || []).length === 1);
+  check('blog index lists every post', blogPosts.every((p) => blogHtml.includes(p.title)));
+  check(
+    'blog copy is not mojibake',
+    !blogHtml.includes('???') && !blogHtml.includes('\uFFFD'),
+  );
+
+  const firstPost = blogPosts[0];
+  const { default: BlogPost } = await server.ssrLoadModule('/src/pages/BlogPost.tsx');
+  const postHtml = renderToString(createElement(BlogPost, { slug: firstPost.slug }));
+  check('blog post renders', postHtml.includes(firstPost.title), firstPost.slug);
+  check('blog post has exactly one <h1>', (postHtml.match(/<h1[\s>]/g) || []).length === 1);
+  check('blog post renders its body', postHtml.includes('Introduction'));
+  check('blog JSON-LD uses the real domain', !postHtml.includes('rokarpos.com'));
+
+  const { default: IndustryPage } = await server.ssrLoadModule('/src/pages/IndustryPage.tsx');
+  const industry = content.industries[0];
+  const indHtml = renderToString(createElement(IndustryPage, { id: industry.id }));
+  check('industry page renders', indHtml.includes(industry.name));
+  check('industry page has exactly one <h1>', (indHtml.match(/<h1[\s>]/g) || []).length === 1);
+  check(
+    'industry page lists its feature points',
+    industry.points.every((point) => indHtml.includes(point)),
+  );
+
   console.log(`\n${failures.length === 0 ? 'ALL CHECKS PASSED' : `${failures.length} CHECK(S) FAILED`}`);
   process.exit(failures.length === 0 ? 0 : 1);
 } finally {

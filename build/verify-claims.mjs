@@ -172,6 +172,15 @@ const ALLOWLIST = [
     re: /\b(?:web|browser)\b[^.]{0,90}\btrial\b|\btrial\b[^.]{0,90}\b(?:web|browser)\b/i,
     why: "the browser version genuinely grants a 7-day trial: pos-app/cloud/src/accounts.ts sets TRIAL_DAYS = 7, /api/signup inserts the shop with plan='trial' and trial_ends_at = now + 7d, and signup asks for shop name + username + password only (no card). The DESKTOP app still ships no trial, so 'trial' is only allowed in a sentence that names the web/browser version.",
   },
+  // A changelog note rather than a marketing performance promise, and this one
+  // number is real: the 2.25.0 WhatsApp QR fix moved the Settings-page status
+  // poll to 10 s. pos-app src/renderer/src/pages/Settings.tsx really does run
+  // `setInterval(..., 10000)` with the comment "Less frequent polling (10s) to
+  // reduce noise", so this seconds figure is measured, not invented.
+  {
+    re: /\bpolling interval\b[^.]{0,40}\b10\s*(?:second|seconds|s)\b/i,
+    why: 'pos-app src/renderer/src/pages/Settings.tsx polls WhatsApp status with setInterval(..., 10000) — a real 10-second interval, described in the 2.25.0 changelog.',
+  },
 ];
 
 /** Split content into sentences, keeping the offset so failures point at a string. */

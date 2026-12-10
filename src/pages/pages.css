@@ -1,0 +1,373 @@
+/* Styles for the blog and the industry landing pages.
+ *
+ * These pages existed as components before they were routed (App.tsx now
+ * mounts them) and this file is what makes them look like the rest of the
+ * site. It is imported by the three page components, so Vite emits it as an
+ * async chunk: home-page visitors do not download it.
+ *
+ * Colours come from the tokens in styles.css. Small text uses --muted, not
+ * --muted-light: #7b9189 on the cream surface is only ~3.3:1, which fails
+ * WCAG AA for normal-sized text.
+ */
+
+/* ---------- shared page shell ---------- */
+
+.blog-page,
+.blog-post-page,
+.industry-page {
+  padding: calc(var(--nav-h) + 44px) 0 clamp(64px, 8vw, 96px);
+  background: var(--cream);
+}
+
+.blog-page .muted,
+.blog-post-page .muted,
+.industry-page .muted {
+  color: var(--muted);
+}
+
+.blog-page .text-center {
+  text-align: center;
+}
+
+/* ---------- blog index ---------- */
+
+.blog-header {
+  max-width: 760px;
+  margin-bottom: 32px;
+}
+
+.blog-header h1 {
+  margin-bottom: 12px;
+}
+
+.blog-header p {
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
+.blog-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 34px;
+}
+
+.filter-btn {
+  border: 1.5px solid rgba(8, 58, 45, 0.16);
+  background: var(--cream-hi);
+  color: var(--charcoal);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 9px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background 0.18s ease, color 0.18s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--teal-accent);
+  color: var(--teal);
+}
+
+.filter-btn.active {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: var(--cream-hi);
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 26px;
+  background: var(--cream-hi);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-2);
+  border-color: var(--border-glow);
+}
+
+.blog-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.blog-category {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--teal-50);
+  color: var(--teal);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.blog-date {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.blog-card h2 {
+  font-size: 1.35rem;
+  line-height: 1.25;
+}
+
+.blog-card h2 a:hover {
+  color: var(--teal);
+}
+
+.blog-excerpt {
+  flex: 1;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.blog-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.blog-read-time {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* ---------- blog post ---------- */
+
+.blog-post-page .container {
+  max-width: 860px;
+}
+
+.blog-post-header {
+  margin-bottom: 32px;
+}
+
+.blog-post-header h1 {
+  margin: 14px 0 16px;
+  font-size: clamp(1.9rem, 4vw, 2.9rem);
+  line-height: 1.15;
+}
+
+.blog-post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.blog-post-content {
+  color: var(--charcoal-soft);
+  font-size: 1.02rem;
+  line-height: 1.75;
+}
+
+.blog-post-content h2 {
+  margin: 40px 0 14px;
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+}
+
+.blog-post-content h3 {
+  margin: 28px 0 10px;
+}
+
+.blog-post-content p {
+  margin: 0 0 16px;
+}
+
+.blog-post-content ul,
+.blog-post-content ol {
+  margin: 0 0 18px;
+  padding-left: 24px;
+}
+
+.blog-post-content li {
+  margin-bottom: 8px;
+}
+
+.blog-post-content a {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.blog-post-content table {
+  display: block;
+  width: 100%;
+  margin: 20px 0 26px;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  overflow-x: auto;
+}
+
+.blog-post-content th,
+.blog-post-content td {
+  padding: 10px 12px;
+  border: 1px solid var(--border-subtle);
+  text-align: left;
+  vertical-align: top;
+}
+
+.blog-post-content th {
+  background: var(--teal-50);
+  font-weight: 700;
+}
+
+.blog-post-content blockquote {
+  margin: 24px 0;
+  padding: 16px 20px;
+  background: var(--cream-dim);
+  border-left: 3px solid var(--teal-accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.blog-post-content code {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: var(--cream-dim);
+  font-size: 0.92em;
+}
+
+.blog-post-footer {
+  margin-top: 40px;
+}
+
+.blog-post-footer hr {
+  margin: 0 0 24px;
+  border: 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.blog-tag {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--teal-50);
+  color: var(--teal);
+  font-size: 0.78rem;
+}
+
+/* ---------- industry pages ---------- */
+
+.industry-header {
+  max-width: 760px;
+  margin-bottom: 34px;
+}
+
+.industry-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 74px;
+  height: 74px;
+  margin-bottom: 18px;
+  border-radius: 20px;
+  background: var(--teal-50);
+  color: var(--teal);
+}
+
+.industry-header h1 {
+  margin-bottom: 8px;
+}
+
+.industry-urdu {
+  margin-bottom: 12px;
+  color: var(--teal);
+  font-family: var(--font-urdu);
+  font-size: 1.3rem;
+  line-height: 2;
+}
+
+.industry-desc {
+  max-width: 680px;
+  color: var(--muted);
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
+.industry-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 14px;
+  margin: 32px 0 44px;
+}
+
+.industry-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 18px;
+  background: var(--cream-hi);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-1);
+}
+
+.feature-bullet {
+  color: var(--teal);
+  font-weight: 800;
+}
+
+.industry-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: clamp(28px, 4vw, 44px);
+  background: var(--teal-deep);
+  border-radius: var(--radius);
+}
+
+.industry-cta-text {
+  margin: 0;
+  color: var(--cream-hi);
+  font-size: 1.15rem;
+}
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 640px) {
+  .blog-page,
+  .blog-post-page,
+  .industry-page {
+    padding-top: calc(var(--nav-h) + 28px);
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .industry-cta {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

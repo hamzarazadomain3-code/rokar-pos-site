@@ -1,11 +1,23 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { NAV_LINKS, DOWNLOAD_URL, WEB_APP_URL, CONTACT, HAS_WHATSAPP, DOWNLOAD } from '../content';
 import Icon from './Icon';
 import Logo from './Logo';
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  const onHome =
+    typeof window === 'undefined' ? true : window.location.pathname === '/';
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open]);
+
   const { scrollY } = useScroll();
   const bg = useTransform(
     scrollY,
@@ -21,7 +33,7 @@ export default function Navbar() {
   return (
     <motion.header className="nav" style={{ background: bg, borderBottomColor: border }}>
       <div className="container nav-inner">
-        <a href="#top" className="nav-logo" aria-label="Rokar POS Home">
+        <a href={onHome ? '#top' : '/'} className="nav-logo" aria-label="Rokar POS Home">
           <Logo src="/logo.png" />
           <span className="nav-tag-badge">OFFLINE POS</span>
         </a>
@@ -71,6 +83,7 @@ export default function Navbar() {
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle menu"
           aria-expanded={open}
+          aria-controls="mobile-nav"
         >
           <span />
           <span />
@@ -79,7 +92,7 @@ export default function Navbar() {
       </div>
 
       {open && (
-        <div className="nav-mobile">
+        <div className="nav-mobile" id="mobile-nav">
           {NAV_LINKS.map((l) => (
             <a key={l.href} href={l.href} onClick={() => setOpen(false)}>
               {l.label}

@@ -33,8 +33,27 @@ export default async function handler(req: IncomingMessage, res: ServerResponse)
   }
 
   const body = (req as Req).body;
-  if (!body || typeof body.content !== 'object' || body.content === null) {
+  if (
+    !body ||
+    typeof body.content !== 'object' ||
+    body.content === null ||
+    Array.isArray(body.content)
+  ) {
     await result(400, { error: 'content is required' });
+    return;
+  }
+
+  // The editor only ever sends the full content.json object. Refusing a
+  // partial one here keeps a bug (or a stale client) from overwriting the
+  // live site with a document that is missing whole sections.
+  const requiredSections = ['meta', 'site', 'nav', 'hero', 'features', 'pricing', 'download', 'changelog'];
+  const missing = requiredSections.filter(
+    (key) => !(key in (body.content as Record<string, unknown>)),
+  );
+  if (missing.length) {
+    await result(400, {
+      error: `content is missing required section(s): ${missing.join(', ')}`,
+    });
     return;
   }
 

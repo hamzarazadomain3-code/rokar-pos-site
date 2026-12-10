@@ -44,6 +44,20 @@ export default function IndustrySolutions() {
           </div>
         </Reveal>
 
+        {/* Crawlable links to the five full industry pages. The tabs above are
+            buttons, so without this row the home page had no <a> pointing at
+            /industry/*. */}
+        <Reveal delay={0.1}>
+          <nav className="ind-pages" aria-label="Industry guides">
+            <span>Full guides:</span>
+            {INDUSTRIES.map((ind) => (
+              <a key={ind.id} href={`/industry/${ind.id}`} onClick={() => setActiveId(ind.id)}>
+                {ind.name}
+              </a>
+            ))}
+          </nav>
+        </Reveal>
+
         {/* Selected Industry Card */}
         <Reveal delay={0.16}>
           <AnimatePresence mode="wait">
@@ -92,6 +106,9 @@ export default function IndustrySolutions() {
                         <Icon name="download" size={16} /> Download Karein
                       </a>
                     )}
+                    <a className="ind-page-link" href={`/industry/${activeIndustry.id}`}>
+                      Poora page dekhein →
+                    </a>
                   </div>
                 </div>
 

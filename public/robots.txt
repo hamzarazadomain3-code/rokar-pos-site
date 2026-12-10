@@ -1,14 +1,18 @@
 # Rokar POS — https://rokarpos.co.uk/
 #
-# The whole site is one page, so the crawler is told to sit on the homepage
-# rather than crawl a set of empty section URLs (#features, #pricing, ...).
-# Those fragments are the same document and only waste crawl budget.
+# Real pages: /, /client-guide/, /tutorials/, /blog, /blog/<slug> and
+# /industry/<id>. The section fragments (#features, #pricing, ...) are the
+# same document, so they stay out of the sitemap and only waste crawl budget.
 
 User-agent: *
 Allow: /
 
-# /#/admin is the private content editor. It is a client-side route, so no
-# crawler ever sees a real page here, but the exclusion documents the intent.
+# The private content editor. It is a client-side hash route, so no crawler
+# ever sees a real page here, but the exclusion documents the intent.
 Disallow: /admin
+
+# Server endpoints and machine-readable guide data — nothing to index.
+Disallow: /api/
+Disallow: /downloads/*.json
 
 Sitemap: https://rokarpos.co.uk/sitemap.xml
