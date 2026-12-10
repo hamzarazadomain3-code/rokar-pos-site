@@ -308,7 +308,7 @@
         "num": "01",
         "icon": "download",
         "title": "Download & Install",
-        "desc": "Download the free Windows installer (115 MB). One-click setup. No technical skills needed.",
+        "desc": "Download the free Windows installer (223 MB). One-click setup. No technical skills needed.",
         "urdu": "ڈاؤن لوڈ کریں اور انسٹال کریں"
       },
       {
@@ -402,7 +402,7 @@
     "eyebrow": "Abhi Shuru Karein",
     "titleA": "Download Rokar POS",
     "titleB": "Free Download, One-Time Licence",
-    "lead": "Windows 10 & 11 ready. About 115 MB. One-click install. Billing, stock aur udhaar hamesha offline chalte hain.",
+    "lead": "Windows 10 & 11 ready. About 223 MB. One-click install. Billing, stock aur udhaar hamesha offline chalte hain.",
     "buttonLabel": "Download Rokar POS",
     "facts": "Free Download - Windows 10 & 11 - Licence Key Chahiye",
     "webTitle": "Browser Version — bina install",
@@ -508,7 +508,7 @@
       "sub": "Koi bideai tracking ya telemetry nahi. Sirf licence ke liye shop ka naam, phone aur payment details server par jaate hain."
     },
     {
-      "value": 115,
+      "value": 223,
       "suffix": " MB",
       "label": "Installer Size",
       "sub": "Windows 10/11 setup, measured on the actual file"
