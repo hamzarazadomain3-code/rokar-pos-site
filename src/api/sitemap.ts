@@ -53,6 +53,8 @@ const staticRoutes = [
   { path: '/#how', changefreq: 'monthly', priority: 0.7 },
   { path: '/#pricing', changefreq: 'weekly', priority: 0.9 },
   { path: '/#download', changefreq: 'weekly', priority: 0.9 },
+  { path: '/client-guide/', changefreq: 'monthly', priority: 0.8 },
+  { path: '/tutorials/', changefreq: 'monthly', priority: 0.8 },
 ];
 
 export const config = { runtime: 'nodejs' };

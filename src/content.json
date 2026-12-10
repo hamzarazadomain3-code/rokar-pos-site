@@ -9,7 +9,7 @@
     "downloadUrl": "https://github.com/hamzarazadomain3-code/pos-releases/releases/latest/download/RokarPOS-Setup.exe",
     "releasesPage": "https://github.com/hamzarazadomain3-code/pos-releases/releases/latest",
     "webAppUrl": "https://rokar-pos.bakery-saas.workers.dev/",
-    "latestVersion": "2.33.0",
+    "latestVersion": "2.37.0",
     "contact": {
       "phone": "",
       "phoneTel": "",
@@ -47,6 +47,10 @@
       {
         "href": "/client-guide/",
         "label": "Client Guide"
+      },
+      {
+        "href": "/tutorials/",
+        "label": "Tutorials"
       }
     ]
   },
@@ -524,6 +528,19 @@
   ],
   "testimonials": [],
   "changelog": [
+    {
+      "version": "2.37.0",
+      "date": "2026-12-10",
+      "title": "Client guide aur tutorial videos — app, web aur website par",
+      "notes": [
+        "Client guide ab app ke andar: Help → Client Guide (PDF), aur F1 shortcut dialog se bhi — English, Roman English aur bilingual PDF.",
+        "Teen PDFs installer ke saath aati hain, is liye guide offline bhi khulti hai; website ke /client-guide/ page se bhi download ho sakti hai.",
+        "Guide v2.37.0 ke mutabiq rebuild hui — har chapter mein steps lagataar numbered hain (1, 2, 3…) aur chapter heading page ke neeche akeli nahi chhootti.",
+        "Help menu mein naya 'Tutorial Videos' item: browser mein website ka /tutorials/ page kholta hai.",
+        "Website par naya /tutorials/ page: 14 chapters, har chapter English aur Roman Urdu voice-over ke saath (YouTube).",
+        "Videos sample dukaan (Demo Bakery) par hain — koi asli shop data nahi."
+      ]
+    },
     {
       "version": "2.33.0",
       "date": "2026-11-28",

@@ -21,6 +21,9 @@ const AdminGate = lazy(() => import('./admin/AdminGate'));
 // The client guide page. Lazy, like the 3D hero, so it never sits in the
 // first-load bundle of the home page (npm run verify:bundle checks that).
 const ClientGuide = lazy(() => import('./pages/ClientGuide'));
+// The tutorial video course. Lazy for the same reason: the home page's
+// first-load bundle must not grow because of a page most visitors never open.
+const Tutorials = lazy(() => import('./pages/Tutorials'));
 
 export default function App() {
   const canRender3D = useCanRender3D();
@@ -30,12 +33,19 @@ export default function App() {
   // this shell (see vercel.json).
   const path = typeof window !== 'undefined' ? window.location.pathname : '';
   const isGuide = path.startsWith('/client-guide');
+  const isTutorials = path.startsWith('/tutorials');
 
   return (
     <>
       {isGuide ? (
         <Suspense fallback={<div className="container guide-loading">Loading the client guide…</div>}>
           <ClientGuide />
+        </Suspense>
+      ) : isTutorials ? (
+        <Suspense
+          fallback={<div className="container guide-loading">Loading the tutorial videos…</div>}
+        >
+          <Tutorials />
         </Suspense>
       ) : hash.startsWith('#/admin') ? (
         <Suspense fallback={<AdminGate />}>

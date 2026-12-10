@@ -1,0 +1,23 @@
+{
+  "updated": "2026-12-10",
+  "full": {
+    "en": "",
+    "ur": ""
+  },
+  "chapters": {
+    "01-intro-login": { "en": "", "ur": "" },
+    "02-dashboard": { "en": "", "ur": "" },
+    "03-billing-basics": { "en": "", "ur": "" },
+    "04-customer-discount-quicksale": { "en": "", "ur": "" },
+    "05-returns-void-history": { "en": "", "ur": "" },
+    "06-udhaar-khata": { "en": "", "ur": "" },
+    "07-inventory": { "en": "", "ur": "" },
+    "08-purchases": { "en": "", "ur": "" },
+    "09-expenses-shifts-drawer": { "en": "", "ur": "" },
+    "10-reports": { "en": "", "ur": "" },
+    "11-labels-designer": { "en": "", "ur": "" },
+    "12-settings-admin": { "en": "", "ur": "" },
+    "13-backup-security": { "en": "", "ur": "" },
+    "14-extras": { "en": "", "ur": "" }
+  }
+}
