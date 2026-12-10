@@ -18,6 +18,7 @@
     "verify:contrast": "node build/verify-contrast.mjs",
     "verify": "npm run typecheck && npm run verify:content && npm run verify:claims && npm run verify:industries && npm run verify:contrast && npm run verify:ssr && npm run verify:fonts && npm run build && npm run verify:bundle",
     "youtube:ids": "node scripts/apply-youtube-ids.mjs",
+    "youtube:upload": "node scripts/youtube-upload.mjs",
     "fonts": "python build/build_fonts.py",
     "og:cover": "python build/build-og-cover.py"
   },
