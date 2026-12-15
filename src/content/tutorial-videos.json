@@ -1,23 +1,65 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-15",
   "full": {
     "en": "",
     "ur": ""
   },
   "chapters": {
-    "01-intro-login": { "en": "", "ur": "" },
-    "02-dashboard": { "en": "", "ur": "" },
-    "03-billing-basics": { "en": "", "ur": "" },
-    "04-customer-discount-quicksale": { "en": "", "ur": "" },
-    "05-returns-void-history": { "en": "", "ur": "" },
-    "06-udhaar-khata": { "en": "", "ur": "" },
-    "07-inventory": { "en": "", "ur": "" },
-    "08-purchases": { "en": "", "ur": "" },
-    "09-expenses-shifts-drawer": { "en": "", "ur": "" },
-    "10-reports": { "en": "", "ur": "" },
-    "11-labels-designer": { "en": "", "ur": "" },
-    "12-settings-admin": { "en": "", "ur": "" },
-    "13-backup-security": { "en": "", "ur": "" },
-    "14-extras": { "en": "", "ur": "" }
+    "01-intro-login": {
+      "en": "nvwUnj3Vwdg",
+      "ur": "sopmOePZCvI"
+    },
+    "02-dashboard": {
+      "en": "ATGqP8996xM",
+      "ur": "ybvrP4Y58wk"
+    },
+    "03-billing-basics": {
+      "en": "oGTpXHFy0Tc",
+      "ur": "-gOoCUWgqMU"
+    },
+    "04-customer-discount-quicksale": {
+      "en": "acLq8g_rNO4",
+      "ur": "nimKxjXmt_U"
+    },
+    "05-returns-void-history": {
+      "en": "LIvhqm5l2ys",
+      "ur": ""
+    },
+    "06-udhaar-khata": {
+      "en": "",
+      "ur": ""
+    },
+    "07-inventory": {
+      "en": "ZPV5nNSe5sw",
+      "ur": ""
+    },
+    "08-purchases": {
+      "en": "",
+      "ur": ""
+    },
+    "09-expenses-shifts-drawer": {
+      "en": "",
+      "ur": ""
+    },
+    "10-reports": {
+      "en": "",
+      "ur": ""
+    },
+    "11-labels-designer": {
+      "en": "",
+      "ur": ""
+    },
+    "12-settings-admin": {
+      "en": "",
+      "ur": ""
+    },
+    "13-backup-security": {
+      "en": "",
+      "ur": ""
+    },
+    "14-extras": {
+      "en": "",
+      "ur": ""
+    }
   }
 }
